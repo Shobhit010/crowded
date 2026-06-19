@@ -1,0 +1,6 @@
+{
+  "name": "CROWDED",
+  "description": "A chaotic, psychologically overwhelming population pressure survival game. Survive yourself as copies spawn every 30 seconds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
